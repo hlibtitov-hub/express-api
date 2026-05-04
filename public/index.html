@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Panel | Products API</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      color: #111;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px 40px;
+    }
+
+    main {
+      padding: 30px 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    button {
+      padding: 10px 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #111;
+      color: white;
+    }
+
+    button.delete {
+      background: #d32f2f;
+    }
+
+    input {
+      padding: 10px;
+      margin: 5px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .product {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+      padding: 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Admin Panel</h1>
+    <p>Управление товарами через Express API</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Список товаров</h2>
+      <button onclick="loadProducts()">Обновить список</button>
+      <div id="products"></div>
+    </section>
+
+    <section class="card">
+      <h2>Обновить товар</h2>
+
+      <input id="productId" placeholder="ID товара" />
+      <input id="productName" placeholder="Новое имя" />
+      <button onclick="updateProduct()">Обновить</button>
