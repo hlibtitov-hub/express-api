@@ -1,3 +1,7 @@
+//1. Создаёт Express-приложение
+//2. Подключает middleware
+//3. Подключает routes
+//4. Запускает сервер
 // src/services/productsService.js
 // Service — это слой, который работает с данными.
 // Важно: service НЕ работает с req/res.
